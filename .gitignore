@@ -1,0 +1,40 @@
+# Local notes
+.claude/
+CLAUDE.md
+tasks/
+todo.md
+
+# Gradle and Android
+.gradle/
+.kotlin/
+build/
+local.properties
+captures/
+.cxx/
+*.apk
+*.aab
+*.idsig
+
+# Signing and secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+.env
+.env.*
+
+# Editor and temporary files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# Backup and export files made while testing can hold real codes. Only the made-up test files are committed.
+*.wdauth
+!core/src/test/resources/*.wdauth

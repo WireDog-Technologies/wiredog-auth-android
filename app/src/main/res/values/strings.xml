@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WireDog Authenticator</string>
+    <string name="short_name">WireDog Auth</string>
+    <string name="codes">Codes</string>
+</resources>
